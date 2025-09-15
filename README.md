@@ -1,3 +1,7 @@
+
+<img width="2048" height="950" alt="Honeypot-_BlogCover_1024x475" src="https://github.com/user-attachments/assets/0ec4b606-9010-4052-8c85-a502146aae13" />
+
+
 # 🔒 Detecting Brute Force Attacks with a Honeypot in Microsoft Sentinel SOC
 
 ## 📌 Overview  
@@ -340,15 +344,17 @@ I do suggest leaving your VM running for 12 to 24 hours and reviewing the attack
 <br>
 <br>
 <br>
----
+
 
 ## 📊 Results & Findings  
-- Will Update after 24 hours of logging.  
+- The below is my attack map after 14 hours of exposure:
 
 
+   <img width="1340" height="796" alt="Screenshot 2025-09-15 at 10 43 40 AM" src="https://github.com/user-attachments/assets/4dec3a58-9e6e-4bde-ae0b-ba191cb36083" />
 <br>
 <br>
 <br>
+- You can review the raw data of the attack information with <a href="https://drive.google.com/file/d/1mEjn4EsmSAOLJ_KFwZRHxcxKjoElk1jg/view?usp=sharing">this csv</a> file.
 
 ## 🚀 Skills Demonstrated  
 - <b>Provisioned and secured cloud infrastructure</b> by deploying an Azure subscription with virtual machine resources configured for monitoring.
